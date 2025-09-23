@@ -1,0 +1,12 @@
+5-Step Guide to Adding Liquidity
+Here are the general steps to add liquidity to a decentralized exchange (DEX) to facilitate your swap, should it be needed. This process is common to many platforms like Uniswap, Curve, or Balancer.
+
+Connect your Wallet: First, you need to connect your crypto wallet to the program. The revised frontend code includes a "Connect Wallet" button that will prompt you to link your wallet, such as MetaMask, to the dApp.
+
+Select a Token Pair: Choose the two tokens that form the liquidity pool. In this case, it would be a wrapped token and a stablecoin. You will need to select the stablecoin you wish to provide liquidity for.
+
+Approve the Tokens: Before you can deposit the tokens into the liquidity pool, you must give the smart contract permission to access them in your wallet. This is typically done with a transaction that calls the approve function on the token contracts. The revised HTML code includes this step in the liquidity-adding function.
+
+Deposit the Tokens: Once approved, you can deposit both the wrapped token and the stablecoin into the liquidity pool. The amount of each token is usually balanced based on the pool's current price ratio. The revised Solidity contract has a simplified addLiquidity function for this.
+
+Receive LP Tokens: After you've successfully deposited your tokens, the protocol will issue you Liquidity Provider (LP) tokens. These tokens represent your share of the liquidity pool and can be used to redeem your original assets plus a portion of the trading fees at any time.
